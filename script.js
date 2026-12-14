@@ -64,7 +64,7 @@ const questions = [
     subtitle: "Après tout ce que je raconte sur mes études 😂",
     answers: [
       "EPITA",
-      "ESEO",
+      "ESEO ❤️",
       "ESIEE",
       "ECE"
     ],
@@ -129,7 +129,7 @@ envelopeButton.addEventListener("click", () => {
     intro.classList.add("hidden");
     quiz.classList.remove("hidden");
     showQuestion();
-  }, 1500);
+  }, 1800);
 });
 
 // Affichage d'une question
