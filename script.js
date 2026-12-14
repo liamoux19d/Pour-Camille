@@ -6,81 +6,94 @@ const quiz = document.getElementById("quiz");
 const finalScreen = document.getElementById("final");
 
 const questions = [
+  
+const questions = [
   {
-    title: "Qui est le plus chanceux dans ce couple ?",
-    subtitle: "Attention, il y a une réponse à ne pas rater 😂",
+    title: "Quel est mon objectif professionnel dans l'aviation ?",
+    subtitle: "Si tu te trompes pas de bisous 😘",
     answers: [
-      "Moi, évidemment 😎",
-      "Toi, parce que tu m'as moi 🤭",
-      "On est tous les deux ❤️"
+      "Travailler comme mécanicien avion 😎",
+      "Devenir contrôleur aérien 🤭",
+      "Pilote de ligne ❤️",
+      "Devenir personnel navigant commercial"
     ],
+    correctAnswer: 2,
     feedback: [
       "Ah, au moins tu as confiance en toi 😂",
       "Exactement. Enfin quelqu'un de lucide !",
-      "Bon, je valide cette réponse ❤️"
+      "Bon, je valide cette réponse ❤️",
+      "Pas mal, mais ce n'est pas ça 😘"
     ]
   },
   {
-    title: "Si je te vole quelque chose, ce serait quoi ?",
-    subtitle: "Réfléchis bien...",
+    title: "Quel est mon club de football préféré ?",
+    subtitle: "Attention, celle-là est importante 😂❤️",
     answers: [
-      "Tous tes bisous 😘",
-      "Ton pull préféré",
-      "Ton cœur ❤️",
-      "Tes frites, même les dernières 🍟"
+      "Real Madrid 🤍",
+      "PSG 🔵🔴",
+      "FC Barcelone ❤️💙",
+      "Real Zaragoza ⚽"
     ],
+    correctAnswer: 1,
     feedback: [
-      "Prépare-toi, je compte en voler beaucoup !",
-      "Il sera officiellement à moi maintenant.",
-      "Trop tard, je l'ai déjà ❤️",
-      "Ah oui, là c'est du sérieux 😂"
+      "Tu veux vraiment me faire perdre mes bisous ? 😂",
+      "ÉVIDEMMENT ! PARIS EST MAGIQUE ❤️💙",
+      "Mais non, tu me connais si mal ? 😭",
+      "C'est pas mal, mais non 😂"
     ]
   },
   {
-    title: "Si on était coincés sur une île déserte ?",
-    subtitle: "Un scénario très réaliste, bien sûr.",
+    title: "Quelle est ma position préférée ?",
+    subtitle: "Oula, attention à ta réponse 🤭🔥",
     answers: [
-      "On construit notre petite maison 🏡",
-      "On mange et on dort toute la journée",
-      "Je te fais des câlins H24",
-      "On cherche du Wi-Fi 😂"
+      "Missionnaire 😇",
+      "Cowgirl 🤠",
+      "Cuillère 🥰",
+      "Andromaque ❤️"
     ],
+    correctAnswer: 1,
     feedback: [
-      "Notre petit paradis à nous !",
-      "Le programme parfait finalement.",
-      "C'est exactement ce que je voulais entendre 🥹",
-      "Même sur une île, tu ne lâches pas ton téléphone 😂"
+      "Un classique, mais tu ne me connais pas assez 😂",
+      "Ahhhh, tu me connais beaucoup trop bien 😏❤️",
+      "C'est mignon, mais ce n'est pas ça 🤭",
+      "Pas cette fois, madame 😂"
     ]
   },
   {
-    title: "Combien de bisous est-ce que je te dois ?",
-    subtitle: "Il n'y a pas de limite maximale.",
+    title: "Comment s'appelle mon école d'ingénieur ?",
+    subtitle: "Après tout ce que je raconte sur mes études 😂",
     answers: [
-      "10, ça suffit 😇",
-      "100 minimum !",
-      "Une infinité ❤️"
+      "EPITA",
+      "ESEO ❤️",
+      "ESIEE",
+      "ECE"
     ],
+    correctAnswer: 1,
     feedback: [
-      "Seulement 10 ? Tu es trop raisonnable.",
-      "Ça commence à être un bon contrat !",
-      "Marché conclu, et même plus encore ❤️"
+      "Tu veux me changer d'école maintenant ? 😂",
+      "Exactement ! ESEO, tu suis mes aventures ❤️",
+      "Presque, mais non !",
+      "Il va falloir réviser mes études 😂"
     ]
   },
   {
-    title: "Une dernière chose...",
-    subtitle: "Réponds avec ton cœur 🥹",
+    title: "Si tu pouvais me faire un cadeau là, maintenant ?",
+    subtitle: "La seule bonne réponse, c'est celle qui vient du cœur 🥹",
     answers: [
-      "Je t'aime beaucoup ❤️",
-      "Je t'aime énormément 💗",
-      "Je t'aime plus que tout 🥺"
+      "Un voyage surprise ✈️",
+      "Un maillot du PSG 🔵🔴",
+      "Un énorme câlin et plein de bisous ❤️",
+      "Une journée entière rien que tous les deux 🥰"
     ],
     feedback: [
-      "Moi aussi, mais encore plus !",
-      "Tu ne sais même pas à quel point ❤️",
-      "Viens ici, j'ai besoin d'un câlin."
+      "On part quand ? Je prépare ma valise 😂",
+      "Tu connais mes goûts, ça c'est sûr !",
+      "Viens là, je veux exactement ça 🥹❤️",
+      "Le plus beau programme du monde ❤️"
     ]
   }
 ];
+
 
 let currentQuestion = 0;
 
