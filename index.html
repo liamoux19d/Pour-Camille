@@ -2,40 +2,104 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pour toi ❤️</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juste pour toi ❤️</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <div class="container">
-        <h1>J'ai quelque chose pour toi ❤️</h1>
-        <p class="instruction">Clique sur l'enveloppe...</p>
+  <div class="stars"></div>
+  <div class="hearts" id="hearts"></div>
 
-        <div class="envelope" id="envelope">
-            <div class="back"></div>
-            <div class="letter">
-                <h2>Mon Coeur ❤️ </h2>
-                <p>
-                    Coucou mon chat je voulais te faire un petit mot. 
-                   Je suis tellement content de t'avoir rencontré
-                   T'es une femme adorable et plein de gentillesse.
-                    j'adore te parler et t'appeller. On se voit vite 
-                    gros bisous mon coeur.
-                    
-                    
-                </p>
-                <p class="signature">Je t'adore camille </p>
-            </div>
-            <div class="front"></div>
-            <div class="flap"></div>
-            <div class="heart">❤️</div>
+  <main class="scene">
+
+    <section class="intro" id="intro">
+      <div class="eyebrow">✦ UN PETIT TRUC POUR TOI ✦</div>
+      <h1>J'ai quelque chose<br><em>à te dire...</em></h1>
+      <p class="subtitle">Mais avant, j'ai une petite surprise.</p>
+
+      <button class="envelope-button" id="openEnvelope"
+              aria-label="Ouvrir l'enveloppe">
+        <div class="envelope">
+          <div class="env-back"></div>
+          <div class="letter-preview">
+            <span>Une lettre pour toi</span>
+            <span class="preview-heart">♥</span>
+          </div>
+          <div class="env-left"></div>
+          <div class="env-right"></div>
+          <div class="env-bottom"></div>
+          <div class="env-flap"></div>
+          <div class="wax-seal">♥</div>
         </div>
+      </button>
 
-        <p class="bottom">Une petite surprise rien que pour toi ❤️</p>
-    </div>
+      <p class="click-hint" id="hint">TOUCHE LE PETIT CŒUR POUR OUVRIR</p>
+    </section>
 
-    <script src="script.js"></script>
+    <section class="quiz hidden" id="quiz">
+      <div class="eyebrow">✦ PETITE MISSION ✦</div>
+      <div class="progress"><div id="progressBar"></div></div>
+      <p class="question-count" id="questionCount"></p>
+      <h2 id="questionTitle"></h2>
+      <p class="question-subtitle" id="questionSubtitle"></p>
+      <div class="answers" id="answers"></div>
+      <p class="feedback" id="feedback"></p>
+      <button class="next-button hidden" id="nextButton">
+        Continuer ❤️
+      </button>
+    </section>
+
+    <section class="final hidden" id="final">
+      <div class="final-icon">💌</div>
+      <div class="eyebrow">✦ TU ES ARRIVÉE JUSQU'ICI ✦</div>
+      <h2>Bon... maintenant<br><em>ouvre ton cœur.</em></h2>
+      <button class="reveal-button" id="revealButton">
+        Découvrir ta lettre ❤️
+      </button>
+
+      <article class="love-letter hidden" id="loveLetter">
+        <div class="letter-decoration">♡</div>
+        <p class="letter-date">UNE LETTRE RIEN QUE POUR TOI</p>
+        <h2>Mon amour,</h2>
+
+        <p>
+          Je ne sais pas toujours comment trouver les mots
+          pour te dire à quel point tu comptes pour moi.
+          Mais je voulais prendre un petit moment pour te rappeler
+          que je suis vraiment heureux de t'avoir dans ma vie.
+        </p>
+
+        <p>
+          J'aime nos moments ensemble, nos délires,
+          nos petites disputes parfois (oui, même celles-là 😂),
+          nos câlins et tous ces petits instants qui deviennent
+          des souvenirs précieux.
+        </p>
+
+        <p>
+          Je ne te promets pas que tout sera toujours parfait,
+          mais je te promets de continuer à faire de mon mieux
+          pour te rendre heureuse et te faire sourire.
+        </p>
+
+        <p>
+          Et si je devais recommencer, je te choisirais encore.
+          Toi, et personne d'autre.
+        </p>
+
+        <p class="love-signature">
+          Je t'aime très fort. ❤️
+        </p>
+        <div class="letter-footer">POUR TOUJOURS UN PEU PLUS ♡</div>
+      </article>
+    </section>
+
+    <footer>FAIT AVEC AMOUR, SPÉCIALEMENT POUR TOI ♡</footer>
+  </main>
+
+  <script src="script.js"></script>
 </body>
 </html>
