@@ -1,4 +1,3 @@
-
 const envelopeButton = document.getElementById("openEnvelope");
 const envelope = document.querySelector(".envelope");
 const intro = document.getElementById("intro");
